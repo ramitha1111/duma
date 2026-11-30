@@ -1,5 +1,7 @@
 name: SL Scan
-on: push
+on:
+  workflow_dispatch:
+  "push":
 jobs:
   Scan-Build:
     runs-on: ubuntu-latest
